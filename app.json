@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Hicso Zim",
+    "slug": "hicso-zim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#090A10"
+    },
+    "android": {
+      "package": "com.hicsozim.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#090A10"
+      }
+    }
+  }
+}
