@@ -5,7 +5,7 @@ import {
 } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
 import { StatusBar as ExpoStatusBar } from "expo-status-bar";
-import ChatInput from "./src/components/ChatInput";
+import ChatInput from "./ChatInput";
 
 const COLORS = {
   background: "#090A10",

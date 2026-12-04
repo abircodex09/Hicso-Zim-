@@ -14,6 +14,17 @@
       "adaptiveIcon": {
         "backgroundColor": "#090A10"
       }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ea5a3ecc-494a-43ad-bd4e-8dcc0701d3b9"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.hicsozim.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     }
   }
 }
